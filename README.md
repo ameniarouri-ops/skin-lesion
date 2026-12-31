@@ -1,5 +1,7 @@
 # Skin-lesion image classification (educational ML project)
 
+[![tests](https://github.com/ameniarouri-ops/skin-lesion/actions/workflows/tests.yml/badge.svg)](https://github.com/ameniarouri-ops/skin-lesion/actions/workflows/tests.yml)
+
 A research/learning pipeline for binary classification of selected benign-labelled versus malignant-labelled dermoscopic images. It includes metadata parsing, patient/lesion-grouped train/validation/test splits, EfficientNet-B0 training, held-out metrics and a Streamlit demo.
 
 > **Safety:** This is not a medical device, diagnostic system, screening tool or substitute for a dermatologist. Do not use it to assess real skin concerns. The score is not a calibrated probability.
